@@ -1,0 +1,4 @@
+name: mainQuestPlugin
+version: '1.0-SNAPSHOT'
+main: org.maks.mainQuestPlugin.MainQuestPlugin
+api-version: '1.20'
